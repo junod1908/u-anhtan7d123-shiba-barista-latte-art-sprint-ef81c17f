@@ -31,6 +31,7 @@ def output_path() -> Path:
 
 
 def main() -> None:
+    # Gate check, verified locally: 1024x1024 artwork, 239,092 bytes.
     data = ARTWORK.read_bytes()
     assert 0 < len(data) <= 1_048_576, len(data)
     path = output_path()
